@@ -1,0 +1,10 @@
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\bin\Debug\SuperBattleCity.exe.config
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\bin\Debug\SuperBattleCity.exe
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\bin\Debug\SuperBattleCity.pdb
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.csproj.AssemblyReference.cache
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.Properties.Resources.resources
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.csproj.GenerateResource.cache
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.csproj.CoreCompileInputs.cache
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.exe
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.pdb
+D:\66-040226-1071-2\040223201\Project\Group10_SuperBattleCity\SuperBattleCity\obj\Debug\SuperBattleCity.MainGame.resources
